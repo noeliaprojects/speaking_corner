@@ -8043,7 +8043,7 @@
   {
     "id": "christmas-words",
     "name": "Christmas Words",
-    "cat": "warm",
+    "cat": "xmas",
     "lv": [
       "A1"
     ],
@@ -10925,7 +10925,7 @@
   },
   {
     "id": "b2-rescue-budget",
-    "name": "The 100-Point Rescue",
+    "name": "Decide Together",
     "cat": "b2",
     "lv": [
       "B2"
@@ -10942,92 +10942,153 @@
       "adults"
     ],
     "examPart": "B2 First Speaking Part 3 · collaborative discussion and final decision",
-    "desc": "Five ideas, one impossible budget. Debate the options, then make one joint choice.",
-    "instr": "You are a two-person rescue committee. Discuss all five ideas for two minutes. Then, in one minute, agree on the ONE idea that deserves the budget. Each partner can veto once.",
+    "desc": "Five fun options, one question. Talk about all of them, then agree on the best one, just like Part 3 of the B2 First Speaking.",
+    "instr": "Talk to your partner about all five options for two minutes. Then you have one minute to decide which ONE is the best. You don't have to agree, but you must try!",
     "ph": [
-      "Which would make the biggest difference?",
-      "That could work, although…",
-      "What about the impact on…?",
-      "Shall we settle on…?"
+      "Shall we start with…?",
+      "What do you think about…?",
+      "That's a good point, but…",
+      "I see what you mean, although…",
+      "So, shall we go for…?",
+      "I think we should choose… because…"
     ],
     "cards": [
       {
-        "t": "Which project should get the school's €5,000 grant?",
+        "t": "Your class has won a day out. Which would be the most fun?",
         "sub": [
-          "A quiet study space",
-          "A student-run radio station",
-          "More sports equipment",
-          "A mental-health week",
-          "A creative arts studio"
+          "An escape room",
+          "A theme park",
+          "A cooking class",
+          "Go-karting",
+          "A day at the beach"
         ]
       },
       {
-        "t": "Which idea would best bring a neighbourhood together?",
+        "t": "Your class is planning an end-of-term party. What's the most important thing?",
         "sub": [
+          "Good music",
+          "Lots of food",
+          "Party games",
+          "Decorations",
+          "Secret Santa"
+        ]
+      },
+      {
+        "t": "You're stuck on a desert island for a week. Which thing would help you most?",
+        "sub": [
+          "A fishing rod",
+          "A guitar",
+          "A huge bag of snacks",
+          "A phone with no signal",
+          "Your best friend"
+        ]
+      },
+      {
+        "t": "Your school wants a new after-school club. Which would students enjoy most?",
+        "sub": [
+          "A gaming club",
+          "A cooking club",
+          "A film club",
+          "A dance club",
+          "A gardening club"
+        ]
+      },
+      {
+        "t": "You're planning a surprise for your best friend's birthday. Which would they love most?",
+        "sub": [
+          "A karaoke night",
+          "A mystery trip",
+          "A home-made cake",
+          "A video message from everyone",
+          "Concert tickets"
+        ]
+      },
+      {
+        "t": "Your town wants more young people to go out at weekends. What should it build?",
+        "sub": [
+          "A skate park",
           "An outdoor cinema",
-          "A shared garden",
-          "Weekend sports sessions",
-          "A local music festival",
-          "Free language exchanges"
+          "Food trucks",
+          "A climbing wall",
+          "A free concert stage"
         ]
       },
       {
-        "t": "Which change would make teenagers' journeys safer?",
+        "t": "Which superpower would be most useful in everyday life?",
         "sub": [
-          "Better street lighting",
-          "More bicycle lanes",
-          "A school bus service",
-          "Traffic-free school streets",
-          "Road-safety workshops"
+          "Teleporting",
+          "Speaking every language",
+          "Being invisible",
+          "Stopping time",
+          "Reading minds"
         ]
       },
       {
-        "t": "Which activity should feature in an international exchange week?",
+        "t": "Which job would be the most fun to do for one day?",
         "sub": [
-          "Cooking together",
-          "A city treasure hunt",
-          "Community volunteering",
-          "A photo exhibition",
-          "A sports tournament"
+          "Zookeeper",
+          "Chef",
+          "YouTuber",
+          "Pilot",
+          "Football coach"
         ]
       },
       {
-        "t": "Which improvement would help students cope with exam stress?",
+        "t": "What's the best way to spend a rainy Sunday?",
         "sub": [
-          "More flexible deadlines",
-          "Shorter homework tasks",
-          "Peer study groups",
-          "Outdoor relaxation spaces",
-          "Exam-technique workshops"
+          "A series marathon",
+          "Baking",
+          "Board games",
+          "Going to a museum",
+          "Sleeping all day"
         ]
       },
       {
-        "t": "Which programme would help new pupils settle in?",
+        "t": "You're going on holiday with friends. What could ruin the trip most?",
         "sub": [
-          "Buddy pairs",
-          "Welcome games",
-          "A guided town tour",
-          "After-school clubs",
-          "A student-created handbook"
+          "Losing your passport",
+          "Terrible weather",
+          "Arguing about plans",
+          "Spending all your money",
+          "Missing the train"
+        ]
+      },
+      {
+        "t": "Your class can spend one day without phones. What would be hardest?",
+        "sub": [
+          "Taking photos",
+          "Listening to music",
+          "Finding your way",
+          "Talking to friends",
+          "Knowing the time"
+        ]
+      },
+      {
+        "t": "Which pet would be best for a busy family?",
+        "sub": [
+          "A cat",
+          "A goldfish",
+          "A rabbit",
+          "A dog",
+          "A tortoise"
         ]
       }
     ],
     "guide": {
       "ind": [
-        "Act as the second committee member; challenge at least two ideas.",
-        "Never skip the final decision: students need to justify the agreed choice."
+        "Be the student's partner: give your opinion on two options and ask theirs.",
+        "Practise interrupting politely and inviting ('What do you think?'). Then decide together in one minute."
       ],
       "pair": [
-        "2 minutes: discuss the five options, inviting and responding. 1 minute: decide one winner together.",
-        "Each candidate has a single veto token that must be justified. The opening task is a choice about the prompts."
+        "2 minutes: talk about all five options, giving reasons and asking your partner. 1 minute: decide the best one together.",
+        "Rule: you can't talk for more than 20 seconds without asking your partner something."
       ],
       "grp": [
-        "Split into committees. Different teams may choose different projects, but must prove everyone contributed."
+        "Groups of 3 (exam format with three candidates). One student is the examiner and keeps time.",
+        "Each group reports its final choice and the main reason. Did other groups choose differently?"
       ]
     },
-    "coverQ": "team sorting project proposals budget",
-    "coverP": "Realistic, contextually relevant educational photograph of team sorting project proposals budget. No words or branding.",
-    "coverPhotoRef": "parallel-realities-05b"
+    "coverQ": "friends discussing laughing table"
   },
   {
     "id": "b2-opinion-pingpong",
@@ -12303,5 +12364,571 @@
     },
     "end": "Which question from today would you like to find the answer to?",
     "imgP": "a realistic, wide documentary photo of {x}, no famous people, no text"
+  },
+  {
+    "id": "xmas-gift-shop",
+    "name": "The Christmas Gift Shop",
+    "cat": "xmas",
+    "lv": [
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "fmts": [
+      "ind",
+      "pair",
+      "grp"
+    ],
+    "ages": [
+      "9-12",
+      "12-14",
+      "14-16",
+      "16-18",
+      "19-25",
+      "adults"
+    ],
+    "kind": "single",
+    "img": true,
+    "photoOnly": true,
+    "imgP": "a clear photo of {x} as a christmas present, simple background",
+    "gram": [
+      "Second conditional"
+    ],
+    "focus": "I'd give it to… because… · It would be perfect for someone who… · He/She would love it / wouldn't use it",
+    "desc": "A present appears on the screen. Who in your life would you give it to, and why? Who would hate it?",
+    "instr": "Look at the present. Say who you would give it to and why. Then say who would definitely NOT want it!",
+    "q": [
+      "Who would you give this to?",
+      "Who would hate it?"
+    ],
+    "ph": [
+      "I'd give it to my… because…",
+      "It would be perfect for someone who…",
+      "My… would love it / would never use it.",
+      "It's useful / funny / cosy / a bit boring."
+    ],
+    "ex": "I'd give the socks to my dad because his feet are always cold. My little sister would hate them. She wants a phone!",
+    "cards": [
+      {
+        "t": "Christmas socks",
+        "q": "funny christmas socks"
+      },
+      {
+        "t": "snow globe",
+        "q": "snow globe"
+      },
+      {
+        "t": "box of chocolates",
+        "q": "box of chocolates"
+      },
+      {
+        "t": "board game",
+        "q": "board game box family"
+      },
+      {
+        "t": "woolly scarf",
+        "q": "knitted wool scarf"
+      },
+      {
+        "t": "cookbook",
+        "q": "cookbook kitchen"
+      },
+      {
+        "t": "house plant",
+        "q": "potted house plant"
+      },
+      {
+        "t": "LEGO set",
+        "q": "lego bricks set"
+      },
+      {
+        "t": "headphones",
+        "q": "wireless headphones"
+      },
+      {
+        "t": "jigsaw puzzle",
+        "q": "jigsaw puzzle pieces"
+      },
+      {
+        "t": "Christmas jumper",
+        "q": "christmas jumper sweater"
+      },
+      {
+        "t": "football",
+        "q": "football ball grass"
+      }
+    ],
+    "guide": {
+      "ind": [
+        "Show the present. The student says who they'd give it to and why, and who would hate it.",
+        "Your turn: give a strange answer ('I'd give it to my dog') so they react: 'Really? Why?'",
+        "Last card: the student chooses one present for YOU and explains it."
+      ],
+      "pair": [
+        "A says who they'd give it to; B asks two follow-up questions (How old is he? What does he like?).",
+        "Swap each card.",
+        "End: each partner chooses the best present for the other and explains why."
+      ],
+      "grp": [
+        "Show the present. Three students say who they'd give it to; the class votes for the best reason.",
+        "Then 'Who would hate it?' round: the funniest answer wins a point.",
+        "Finish: every student says which present they'd like for themselves."
+      ]
+    },
+    "end": "What's the best present you've ever given?",
+    "coverQ": "wrapped christmas presents under tree"
+  },
+  {
+    "id": "xmas-naughty-nice",
+    "name": "Naughty or Nice?",
+    "cat": "xmas",
+    "lv": [
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "fmts": [
+      "ind",
+      "pair",
+      "grp"
+    ],
+    "ages": [
+      "9-12",
+      "12-14",
+      "14-16",
+      "16-18",
+      "19-25",
+      "adults"
+    ],
+    "kind": "single",
+    "gram": [
+      "Modals: advice & obligation",
+      "Past simple"
+    ],
+    "focus": "That's naughty / nice because… · He should / shouldn't have… · If I were Santa, I'd give him…",
+    "desc": "Santa needs help with his list! Read what someone did this year and decide: naughty or nice? Then decide what they get for Christmas.",
+    "instr": "Read the situation. Decide together: naughty or nice? Explain why. Then decide what Santa should bring this person (a present or a lump of coal!).",
+    "q": [
+      "Naughty or nice? Why?",
+      "What should Santa bring?"
+    ],
+    "ph": [
+      "That's naughty because…",
+      "That's nice! He/She…",
+      "He shouldn't have… / She should have…",
+      "If I were Santa, I'd give him/her…"
+    ],
+    "ex": "Leo ate all his sister's Christmas chocolates. That's naughty! He should have asked first. If I were Santa, I'd give him a toothbrush.",
+    "cards": [
+      "Leo ate all his sister's Christmas chocolates.",
+      "Emma helped her neighbour carry the shopping every week.",
+      "Marc pretended to be ill to miss a maths exam.",
+      "Sara told her friend that her terrible haircut looked great.",
+      "Pau found a wallet and took it to the police.",
+      "Lucía opened her presents before Christmas and wrapped them again.",
+      "Hugo gave his old toys to a charity shop.",
+      "Alba wore pyjamas to an online class all year.",
+      "Dani always lets his little brother win at video games.",
+      "Nora took the last slice of pizza without asking.",
+      "Jan did all his homework… with ChatGPT.",
+      "Carla walked the neighbour's dog when they were ill."
+    ],
+    "guide": {
+      "ind": [
+        "Read the situation together. The student decides naughty or nice and explains why.",
+        "Push them: 'But maybe he had a reason…' They must answer back.",
+        "They decide what Santa brings. Last round: the student invents a situation about YOU."
+      ],
+      "pair": [
+        "A reads the card and says naughty or nice; B agrees or disagrees with a reason.",
+        "Together decide the present or the lump of coal.",
+        "Swap each card. At the end, each pair writes one new situation for another pair."
+      ],
+      "grp": [
+        "Read the card. Everyone shows thumbs up (nice) or thumbs down (naughty) at the same time.",
+        "Choose one student from each side to explain.",
+        "The class votes on the present. Keep a 'Santa's list' on the board."
+      ]
+    },
+    "end": "Were you naughty or nice this year? Prove it!",
+    "coverQ": "santa claus list scroll quill"
+  },
+  {
+    "id": "xmas-dilemmas",
+    "name": "Christmas Dilemmas",
+    "cat": "xmas",
+    "lv": [
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "fmts": [
+      "ind",
+      "pair",
+      "grp"
+    ],
+    "ages": [
+      "12-14",
+      "14-16",
+      "16-18",
+      "19-25",
+      "adults"
+    ],
+    "kind": "single",
+    "gram": [
+      "Second conditional"
+    ],
+    "focus": "What would you do if…? · I'd probably… / I'd never… · It depends on…",
+    "desc": "Awkward Christmas situations. What would you do? There's no right answer, but you have to choose.",
+    "instr": "Read the situation. Say what you would do and why. Your partner says if they would do the same.",
+    "q": [
+      "What would you do?",
+      "What would most people do?"
+    ],
+    "ph": [
+      "If that happened to me, I'd…",
+      "I'd probably… but I wouldn't…",
+      "It depends on…",
+      "I'd feel so awkward! I'd…"
+    ],
+    "ex": "If my gran gave me an ugly jumper, I'd wear it for dinner to make her happy, but I'd never wear it outside!",
+    "cards": [
+      "Your gran gives you an ugly jumper and asks you to wear it now.",
+      "You receive exactly the same present you gave your friend last year.",
+      "Your secret Santa gives you something very expensive. You spent €5.",
+      "Your family wants you to sing at the Christmas dinner.",
+      "You don't like the food your uncle cooked for 3 hours.",
+      "You get a present but you forgot to buy one for that person.",
+      "Your friend's dog eats the turrón you brought for dinner.",
+      "Someone posts an embarrassing Christmas photo of you.",
+      "Your parents ask you to spend New Year's Eve at home with them.",
+      "You win €1,000 in the Christmas lottery. Nobody knows.",
+      "Your little cousin asks you if Santa is real.",
+      "You break a decoration that your aunt has had for 40 years."
+    ],
+    "guide": {
+      "ind": [
+        "Read the situation. The student says what they'd do and why.",
+        "You disagree with their choice; they defend it.",
+        "Finish: which situation would be the worst for them?"
+      ],
+      "pair": [
+        "A answers; B says if they'd do the same, and asks 'What if…?' to make it harder.",
+        "Swap each card.",
+        "Pairs choose the most awkward situation and act it out in 30 seconds."
+      ],
+      "grp": [
+        "Read the card. Students write A (honest), B (polite lie) or C (escape!) and show it.",
+        "Two students with different letters explain.",
+        "Vote on the best answer for each situation."
+      ]
+    },
+    "end": "What's your funniest real Christmas moment?",
+    "coverQ": "family christmas dinner table food"
+  },
+  {
+    "id": "xmas-would-you-rather",
+    "name": "Christmas Would You Rather",
+    "cat": "xmas",
+    "lv": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "fmts": [
+      "ind",
+      "pair",
+      "grp"
+    ],
+    "ages": [
+      "6-8",
+      "9-12",
+      "12-14",
+      "14-16",
+      "16-18",
+      "19-25",
+      "adults"
+    ],
+    "kind": "versus",
+    "gram": [
+      "Would rather / had better"
+    ],
+    "focus": "Would you rather…? · I'd rather… because… · I'd rather… than…",
+    "desc": "Two Christmas options, choose one! Quick, fun and perfect for the last class before the holidays.",
+    "instr": "Ask: 'Would you rather… or…?' Answer with 'I'd rather… because…'.",
+    "ph": [
+      "Would you rather… or…?",
+      "I'd rather… because…",
+      "I'd rather… than…",
+      "Me too! / No way!"
+    ],
+    "ex": "Would you rather build a snowman or have a snowball fight? I'd rather have a snowball fight because it's more exciting!",
+    "cards": [
+      {
+        "a": "build a snowman",
+        "b": "have a snowball fight"
+      },
+      {
+        "a": "be Santa for a day",
+        "b": "be a reindeer for a day"
+      },
+      {
+        "a": "get one big present",
+        "b": "get ten small presents"
+      },
+      {
+        "a": "eat turrón every day",
+        "b": "never eat turrón again"
+      },
+      {
+        "a": "spend Christmas on the beach",
+        "b": "spend Christmas in the snow"
+      },
+      {
+        "a": "wear a Christmas jumper all December",
+        "b": "wear a Santa hat all December"
+      },
+      {
+        "a": "sing a Christmas song alone",
+        "b": "dance in front of the class"
+      },
+      {
+        "a": "open presents on the 25th",
+        "b": "wait for the Three Kings"
+      },
+      {
+        "a": "decorate the tree",
+        "b": "wrap all the presents"
+      },
+      {
+        "a": "have a talking snowman",
+        "b": "have a flying sledge"
+      },
+      {
+        "a": "eat 12 grapes in 12 seconds",
+        "b": "eat a whole Christmas cake"
+      },
+      {
+        "a": "get a puppy for Christmas",
+        "b": "get a new phone"
+      }
+    ],
+    "guide": {
+      "ind": [
+        "Ask the question; the student answers with 'I'd rather… because…'.",
+        "Then they ask you. React to each other's answers.",
+        "Last card: the student invents a new Christmas question for you."
+      ],
+      "pair": [
+        "Take turns asking. Answer with a full sentence and a reason.",
+        "Partner reacts: 'Me too!' or 'No way! I'd rather…'.",
+        "Count how many answers you have in common."
+      ],
+      "grp": [
+        "Left side of the class = option A, right side = option B. Students move!",
+        "Two students from each side explain their choice.",
+        "Young learners: just point and say 'SNOWMAN!' or 'SNOWBALL!'."
+      ]
+    },
+    "end": "What's your favourite thing about Christmas?",
+    "coverQ": "children snowball fight snow winter"
+  },
+  {
+    "id": "xmas-find-someone",
+    "name": "Christmas Find Someone Who",
+    "cat": "xmas",
+    "lv": [
+      "A1",
+      "A2",
+      "B1"
+    ],
+    "fmts": [
+      "grp"
+    ],
+    "ages": [
+      "9-12",
+      "12-14",
+      "14-16",
+      "16-18",
+      "19-25",
+      "adults"
+    ],
+    "kind": "grid",
+    "gram": [
+      "Present perfect",
+      "Present simple"
+    ],
+    "focus": "Have you ever…? · Do you…? · Yes, I have / No, I haven't · Questions → answers → follow-up",
+    "desc": "Mingle and find a classmate for each square. Ask the question, then one extra question to find out more.",
+    "instr": "Stand up! Ask classmates the questions. When someone says yes, write their name and ask one more question.",
+    "ph": [
+      "Do you…? / Have you ever…?",
+      "Yes, I do. / No, I haven't.",
+      "When? / Why? / What was it like?",
+      "Thanks! Can I ask you another one?"
+    ],
+    "ex": "Have you ever eaten 12 grapes in time? Yes, I have! Was it difficult? Yes, I nearly choked!",
+    "cards": [
+      "…has a real Christmas tree",
+      "…has eaten the 12 grapes in time",
+      "…has a Caga Tió at home",
+      "…prefers Santa to the Three Kings",
+      "…has been to a Christmas market",
+      "…has worn a Christmas jumper",
+      "…can sing a Christmas song in English",
+      "…has built a snowman",
+      "…opens presents on the 24th",
+      "…doesn't like turrón",
+      "…has played Secret Santa",
+      "…has watched 'Home Alone' more than twice",
+      "…has ever been skiing",
+      "…makes a New Year's resolution",
+      "…has a funny family tradition",
+      "…has received a terrible present"
+    ],
+    "guide": {
+      "ind": [
+        "Turn it into an interview: the student asks you every question and you answer with a short story.",
+        "Then swap: you ask, they answer with a follow-up detail."
+      ],
+      "pair": [
+        "Pairs take turns asking each other all the squares and find 5 things in common."
+      ],
+      "grp": [
+        "Everyone stands up and asks different classmates. One name per square only.",
+        "Each 'yes' needs a follow-up question (When? Why? What was it like?).",
+        "Feedback: 'Marta has a Caga Tió at home. It's huge!'"
+      ]
+    },
+    "end": "Which Christmas tradition do you like the most?",
+    "coverQ": "christmas tree decorations lights home"
+  },
+  {
+    "id": "xmas-table-talk",
+    "name": "Christmas Table Talk",
+    "cat": "xmas",
+    "lv": [
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "fmts": [
+      "ind",
+      "pair",
+      "grp"
+    ],
+    "ages": [
+      "12-14",
+      "14-16",
+      "16-18",
+      "19-25",
+      "adults"
+    ],
+    "kind": "single",
+    "gram": [
+      "Present simple",
+      "Past simple"
+    ],
+    "focus": "Talking about traditions: We usually… · We always… · When I was little, I used to… · In my family…",
+    "desc": "Conversation cards for the last class before Christmas: traditions, food, presents and family chaos.",
+    "instr": "Read the question and answer with details. Your partner asks at least one follow-up question.",
+    "q": [
+      "Answer, then ask: 'What about you?'"
+    ],
+    "ph": [
+      "In my family, we usually…",
+      "When I was little, I used to…",
+      "The best / worst part is…",
+      "What about you?"
+    ],
+    "ex": "In my family, we usually have dinner at my gran's on the 24th. The worst part is my uncle's jokes!",
+    "cards": [
+      "What's a typical Christmas meal in your family?",
+      "Santa or the Three Kings? Why?",
+      "What's the best present you've ever received?",
+      "What's the worst Christmas present you've ever got?",
+      "Do you have a strange family tradition?",
+      "What did you believe about Christmas when you were little?",
+      "Is Christmas too commercial?",
+      "Who is the funniest person at your Christmas dinner?",
+      "Which Christmas film can you watch again and again?",
+      "Do you make New Year's resolutions? Do you keep them?",
+      "What would your perfect Christmas holiday look like?",
+      "Which Christmas tradition from another country would you like to try?"
+    ],
+    "guide": {
+      "ind": [
+        "Ask the question and share your own answer after the student's.",
+        "Insist on details: Who? Where? What happened?",
+        "Finish with the student choosing one question to ask you."
+      ],
+      "pair": [
+        "A asks, B answers for 1 minute; A asks one follow-up question. Swap.",
+        "Find one tradition you share and one that's different."
+      ],
+      "grp": [
+        "Small groups of 3–4, one card each round. Everyone answers.",
+        "Each group reports the funniest answer to the class."
+      ]
+    },
+    "end": "What are you most looking forward to this holiday?",
+    "coverQ": "christmas dinner table candles"
+  },
+  {
+    "id": "santa-says",
+    "name": "SANTA SAYS",
+    "cat": "xmas",
+    "lv": [
+      "A1"
+    ],
+    "fmts": [
+      "grp"
+    ],
+    "ages": [
+      "3-6",
+      "6-8"
+    ],
+    "kind": "single",
+    "gram": [],
+    "focus": "Imperatives with Christmas actions: Santa says… jump / fly / wrap / eat",
+    "desc": "Simon Says, Christmas version! Do the action only when you hear 'Santa says…'.",
+    "instr": "LISTEN! DO THE ACTION ONLY WHEN YOU HEAR 'SANTA SAYS'.",
+    "ph": [
+      "SANTA SAYS…",
+      "FLY LIKE A REINDEER!",
+      "HO HO HO!",
+      "MERRY CHRISTMAS!"
+    ],
+    "ex": "SANTA SAYS: FLY LIKE A REINDEER! (everyone flies) … SHAKE YOUR BELLS! (nobody moves!)",
+    "cards": [
+      "FLY LIKE A REINDEER",
+      "SAY HO HO HO",
+      "SHAKE YOUR JINGLE BELLS",
+      "WRAP A PRESENT",
+      "EAT A COOKIE",
+      "BUILD A SNOWMAN",
+      "THROW A SNOWBALL",
+      "SLEEP LIKE SANTA",
+      "DECORATE THE TREE",
+      "BE A STAR",
+      "SHIVER, IT'S COLD!",
+      "OPEN A PRESENT"
+    ],
+    "guide": {
+      "ind": [
+        "Do it with your student: you say, they do. Then they are Santa and give the orders."
+      ],
+      "pair": [
+        "One child is Santa, the other does the actions. Swap after 5 cards."
+      ],
+      "grp": [
+        "Everyone stands up. Say 'SANTA SAYS' + the card and do the action together.",
+        "Sometimes say the action WITHOUT 'Santa says': anyone who moves sits down for one turn (nobody is out for long!).",
+        "Let a child be Santa at the end."
+      ]
+    },
+    "end": "WHAT DO YOU WANT FOR CHRISTMAS?",
+    "coverQ": "santa hat red christmas"
   }
 ]

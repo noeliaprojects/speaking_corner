@@ -424,6 +424,7 @@ button,.btn{font-weight:500}
 .top .brand{letter-spacing:-.035em}
 .top nav .link:hover{color:var(--stamp);text-decoration:underline;text-underline-offset:4px}
 .section-jumps{background:rgba(255,254,250,.96);border-color:#dce7e4;box-shadow:0 4px 14px rgba(28,56,49,.055)}
+.section-jumps button[data-jump="section-xmas"]{color:#c3262e;background:#fde3e1;border-color:#f5c3bf}
 .section-jumps button[data-jump="section-warm"]{color:var(--c-warm);background:var(--accent-warm-bg);border-color:#efd6b9}
 .section-jumps button[data-jump="section-you"]{color:var(--c-you);background:var(--accent-you-bg);border-color:#c9e1f3}
 .section-jumps button[data-jump="section-opinion"]{color:var(--c-opinion);background:var(--accent-opinion-bg);border-color:#e0cfec}
@@ -433,6 +434,7 @@ button,.btn{font-weight:500}
 .section-jumps button:hover:not(:disabled){filter:saturate(1.2) brightness(.97)}
 /* Category titles carry the colour; activity body copy remains neutral. */
 .cat{--category-ink:var(--stamp);--category-soft:var(--stamp-soft)}
+#section-xmas{--category-ink:#c3262e;--category-soft:#fde3e1}
 #section-warm{--category-ink:var(--c-warm);--category-soft:var(--accent-warm-bg)}
 #section-you{--category-ink:var(--c-you);--category-soft:var(--accent-you-bg)}
 #section-opinion{--category-ink:var(--c-opinion);--category-soft:var(--accent-opinion-bg)}
@@ -473,6 +475,7 @@ button.primary:hover,.btn.primary:hover{background:#115b56;border-color:#115b56}
 .section-jumps{background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(6px);border-color:var(--line);box-shadow:0 6px 18px rgba(29,35,48,.06)}
 .section-jumps button[data-jump]{background:var(--paper);border-color:var(--line);color:var(--ink);font-weight:500;display:inline-flex;align-items:center;gap:7px}
 .section-jumps button[data-jump]::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--dot,var(--stamp));flex:0 0 9px}
+.section-jumps button[data-jump="section-xmas"]{--dot:#c3262e}
 .section-jumps button[data-jump="section-warm"]{--dot:var(--c-warm)}
 .section-jumps button[data-jump="section-you"]{--dot:var(--c-you)}
 .section-jumps button[data-jump="section-opinion"]{--dot:var(--c-opinion)}
@@ -596,7 +599,7 @@ const GRAM_GROUPS={"Tenses":["Present simple","Present continuous","Present perf
  "Advanced (C1)":["Inversion","Cleft sentences","Linkers"]};
 const GRAMS=Object.values(GRAM_GROUPS).flat();
 const AGES={"3-6":"Little ones (3–6)","6-8":"Young learners (6–8)","9-12":"Kids (9–12)","12-14":"Pre-teens (12–14)","14-16":"Teens (14–16)","16-18":"Older teens (16–18)","19-25":"Young adults (19–25)","adults":"Adults"};
-const CATS={warm:"Warm-ups",you:"Talk about you",opinion:"Opinions & debate",game:"Games",b2:"B2 First",c1:"C1 Advanced",mine:"My activities"};
+const CATS={xmas:"Christmas",warm:"Warm-ups",you:"Talk about you",opinion:"Opinions & debate",game:"Games",b2:"B2 First",c1:"C1 Advanced",mine:"My activities"};
 const FMTS={ind:"Individual",pair:"Pairs",grp:"Whole group"};
 const LEVELS=["A1","A2","B1","B2","C1"];
 const APPS=[
@@ -792,6 +795,7 @@ function hub(){
   <nav class="section-jumps" id="sectionJumps" aria-label="Jump to activity section">
     <span class="section-jumps-label">Jump to</span>
     <div class="section-jumps-scroll">
+      <button type="button" data-jump="section-xmas">Christmas</button>
       <button type="button" data-jump="section-warm">Warm-ups</button>
       <button type="button" data-jump="section-you">Talk about you</button>
       <button type="button" data-jump="section-opinion">Opinions & debate</button>
