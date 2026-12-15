@@ -3206,5 +3206,37 @@
   "source": "https://commons.wikimedia.org/wiki/File:Santa_Hat_Parade_-_Dorchester_Christmas_Cracker_2022_(52561244694).jpg",
   "title": "File:Santa Hat Parade - Dorchester Christmas Cracker 2022 (52561244694).jpg",
   "query": "santa hat red christmas"
+ },
+ "xmas-gift-shop-cover": {
+  "url": "https://cdn.stocksnap.io/img-thumbs/960w/AIY0GLS5XD.jpg",
+  "author": "Pawel Kadysz",
+  "license": "CC0",
+  "source": "https://stocksnap.io/photo/christmas-presents-AIY0GLS5XD",
+  "title": "Christmas Presents",
+  "query": "christmas presents"
+ },
+ "xmas-naughty-nice-cover": {
+  "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NjkyNzE2LWltYWdlLWt3dnY4MHFhLmpwZw.jpg",
+  "author": "Unknown",
+  "license": "CC0",
+  "source": "https://www.rawpixel.com/image/5906981/photo-image-background-xmas-public-domain",
+  "title": "Free Santa Claus holding color",
+  "query": "santa claus"
+ },
+ "xmas-dilemmas-cover": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%D0%91%D0%BE%D0%B6%D0%B8%D1%9B%D0%BD%D0%B0_%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%B0_%28traditional_Christmas_dinner%3B_Folklore_of_Serbia%29.jpg/1920px-%D0%91%D0%BE%D0%B6%D0%B8%D1%9B%D0%BD%D0%B0_%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%B0_%28traditional_Christmas_dinner%3B_Folklore_of_Serbia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%B6%D0%B8%D1%9B%D0%BD%D0%B0_%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%B0_(traditional_Christmas_dinner;_Folklore_of_Serbia).jpg",
+  "title": "File:Божићна вечера (traditional Christmas dinner; Folklore of Serbia).jpg",
+  "query": "christmas dinner"
+ },
+ "xmas-would-you-rather-cover": {
+  "url": "https://cdn.stocksnap.io/img-thumbs/960w/1KFT5UJUZV.jpg",
+  "author": "Travel Photographer",
+  "license": "CC0",
+  "source": "https://stocksnap.io/photo/snowman-christmas-1KFT5UJUZV",
+  "title": "Snowman Christmas",
+  "query": "snowman"
  }
 }
