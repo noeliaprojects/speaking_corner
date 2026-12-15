@@ -11088,7 +11088,8 @@
         "Each group reports its final choice and the main reason. Did other groups choose differently?"
       ]
     },
-    "coverQ": "friends discussing laughing table"
+    "coverQ": "friends discussing laughing table",
+    "coverP": "Realistic photo of friends discussing laughing table. No words or branding."
   },
   {
     "id": "b2-opinion-pingpong",
@@ -12476,7 +12477,8 @@
       ]
     },
     "end": "What's the best present you've ever given?",
-    "coverQ": "wrapped christmas presents under tree"
+    "coverQ": "wrapped christmas presents under tree",
+    "coverP": "Realistic photo of wrapped christmas presents under tree. No words or branding."
   },
   {
     "id": "xmas-naughty-nice",
@@ -12551,7 +12553,8 @@
       ]
     },
     "end": "Were you naughty or nice this year? Prove it!",
-    "coverQ": "santa claus list scroll quill"
+    "coverQ": "santa claus list scroll quill",
+    "coverP": "Realistic photo of santa claus list scroll quill. No words or branding."
   },
   {
     "id": "xmas-dilemmas",
@@ -12624,7 +12627,8 @@
       ]
     },
     "end": "What's your funniest real Christmas moment?",
-    "coverQ": "family christmas dinner table food"
+    "coverQ": "family christmas dinner table food",
+    "coverP": "Realistic photo of family christmas dinner table food. No words or branding."
   },
   {
     "id": "xmas-would-you-rather",
@@ -12732,7 +12736,8 @@
       ]
     },
     "end": "What's your favourite thing about Christmas?",
-    "coverQ": "children snowball fight snow winter"
+    "coverQ": "children snowball fight snow winter",
+    "coverP": "Realistic photo of children snowball fight snow winter. No words or branding."
   },
   {
     "id": "xmas-find-someone",
@@ -12802,7 +12807,8 @@
       ]
     },
     "end": "Which Christmas tradition do you like the most?",
-    "coverQ": "christmas tree decorations lights home"
+    "coverQ": "christmas tree decorations lights home",
+    "coverP": "Realistic photo of christmas tree decorations lights home. No words or branding."
   },
   {
     "id": "xmas-table-talk",
@@ -12873,7 +12879,8 @@
       ]
     },
     "end": "What are you most looking forward to this holiday?",
-    "coverQ": "christmas dinner table candles"
+    "coverQ": "christmas dinner table candles",
+    "coverP": "Realistic photo of christmas dinner table candles. No words or branding."
   },
   {
     "id": "santa-says",
@@ -12929,6 +12936,7 @@
       ]
     },
     "end": "WHAT DO YOU WANT FOR CHRISTMAS?",
-    "coverQ": "santa hat red christmas"
+    "coverQ": "santa hat red christmas",
+    "coverP": "Realistic photo of santa hat red christmas. No words or branding."
   }
 ]
