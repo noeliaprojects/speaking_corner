@@ -12938,5 +12938,476 @@
     "end": "WHAT DO YOU WANT FOR CHRISTMAS?",
     "coverQ": "santa hat red christmas",
     "coverP": "Realistic photo of santa hat red christmas. No words or branding."
+  },
+  {
+    "id": "xmas-b2-compare",
+    "name": "Christmas Photo Comparison",
+    "cat": "xmas",
+    "lv": [
+      "B1",
+      "B2"
+    ],
+    "fmts": [
+      "ind",
+      "pair",
+      "grp"
+    ],
+    "ages": [
+      "14-16",
+      "16-18",
+      "19-25",
+      "adults"
+    ],
+    "kind": "versus",
+    "compare": true,
+    "img": true,
+    "imgP": "a realistic photo of {x}",
+    "examPart": "B2 First Speaking Part 2 · compare two photographs for one minute",
+    "gram": [
+      "Comparatives & superlatives",
+      "Modals of deduction"
+    ],
+    "focus": "Similarities and differences: Both… / Neither… · whereas / while / on the other hand · It looks as if…",
+    "desc": "Two Christmas photos that look alike but aren't the same. Find the similarities and the differences in one minute.",
+    "instr": "Candidate A: compare the two photos for one minute. Talk about what's similar and what's different. Candidate B: answer the short question after (30 seconds).",
+    "ph": [
+      "Both photos show…",
+      "In the first photo…, whereas in the second…",
+      "One similarity / difference is that…",
+      "They might / could be… because…",
+      "It looks as if…"
+    ],
+    "ex": "Both photos show people decorating a Christmas tree. In the first one they're at home and it looks quite relaxed, whereas in the second they're in a shopping centre, so it might be their job.",
+    "cards": [
+      {
+        "a": "Decorating a tree at home",
+        "b": "Decorating a tree in a shopping centre",
+        "q": "Compare the photos. What's similar and what's different?",
+        "follow": "Where would you rather put up a Christmas tree?"
+      },
+      {
+        "a": "An outdoor Christmas market",
+        "b": "Christmas shopping in a mall",
+        "q": "Compare the photos. What's similar and what's different?",
+        "follow": "Where do you prefer to do your Christmas shopping?"
+      },
+      {
+        "a": "Christmas dinner at home",
+        "b": "Christmas dinner in a restaurant",
+        "q": "Compare the photos. What's similar and what's different?",
+        "follow": "Which do you think is more relaxing?"
+      },
+      {
+        "a": "Wrapping presents",
+        "b": "Opening presents",
+        "q": "Compare the photos. What's similar and what's different?",
+        "follow": "Which do you enjoy more?"
+      },
+      {
+        "a": "Ice skating in a city",
+        "b": "Sledging in the mountains",
+        "q": "Compare the photos. What's similar and what's different?",
+        "follow": "Which would you rather do this winter?"
+      },
+      {
+        "a": "Christmas lights in a city street",
+        "b": "Christmas lights on a house",
+        "q": "Compare the photos. What's similar and what's different?",
+        "follow": "Do people in your town decorate their houses?"
+      },
+      {
+        "a": "Baking Christmas biscuits",
+        "b": "Buying cakes in a bakery",
+        "q": "Compare the photos. What's similar and what's different?",
+        "follow": "Do you prefer homemade or shop-bought food at Christmas?"
+      },
+      {
+        "a": "Christmas in the snow",
+        "b": "Christmas on the beach",
+        "q": "Compare the photos. What's similar and what's different?",
+        "follow": "Where would you like to spend Christmas one day?"
+      }
+    ],
+    "guide": {
+      "ind": [
+        "The student talks for one minute: at least two similarities and two differences.",
+        "You answer the partner question, then swap: you compare and they listen for 'whereas' and 'both'.",
+        "Feedback: one thing they did well and one phrase to add."
+      ],
+      "pair": [
+        "A compares for 1 minute (B times it). B answers the short question in 30 seconds.",
+        "B gives feedback: how many similarities and differences did A mention?",
+        "Swap with the next pair of photos."
+      ],
+      "grp": [
+        "Show the photos. Teams have 30 seconds to write as many similarities and differences as they can.",
+        "One volunteer per team compares for 1 minute using their team's ideas.",
+        "Point for each correct use of both / whereas / while."
+      ]
+    },
+    "end": "Which pair of photos was the hardest to compare?",
+    "coverQ": "christmas tree decorations",
+    "coverP": "Realistic photo of christmas tree decorations."
+  },
+  {
+    "id": "xmas-b2-why",
+    "name": "Why This Christmas?",
+    "cat": "xmas",
+    "lv": [
+      "B2"
+    ],
+    "fmts": [
+      "ind",
+      "pair",
+      "grp"
+    ],
+    "ages": [
+      "14-16",
+      "16-18",
+      "19-25",
+      "adults"
+    ],
+    "kind": "versus",
+    "compare": true,
+    "img": true,
+    "imgP": "a realistic photo of {x}",
+    "examPart": "B2 First Speaking Part 2 · compare two photographs and answer the question",
+    "gram": [
+      "Modals of deduction"
+    ],
+    "focus": "Compare AND answer the question: They might have chosen… because… · Perhaps they prefer… · It could be that…",
+    "desc": "Two Christmas photos and a question, like the real exam: why did these people choose a real tree, and these ones a fake one?",
+    "instr": "Candidate A: compare the photos AND answer the question on the screen (1 minute). Don't just describe! Candidate B: answer the short question after.",
+    "ph": [
+      "In the first photo they've chosen…, probably because…",
+      "The people in the second photo might prefer… since…",
+      "Another reason could be that…",
+      "On the other hand…",
+      "Personally, I'd…"
+    ],
+    "ex": "Both families have a Christmas tree, but the first one bought a real tree, maybe because they love the smell and it feels more traditional. The second family might prefer an artificial one because it's cheaper in the long run and they can use it every year.",
+    "cards": [
+      {
+        "a": "A real Christmas tree",
+        "b": "An artificial Christmas tree",
+        "q": "Why do you think these people chose this kind of tree?",
+        "follow": "Which do you have at home?"
+      },
+      {
+        "a": "A handmade present",
+        "b": "A present from a shop",
+        "q": "Why might people choose to give presents like these?",
+        "follow": "Which kind of present do you prefer to receive?"
+      },
+      {
+        "a": "Writing Christmas cards",
+        "b": "Sending a message on the phone",
+        "q": "Why do you think people choose to send greetings in these ways?",
+        "follow": "When did you last write a card by hand?"
+      },
+      {
+        "a": "Shopping at a Christmas market",
+        "b": "Shopping online for Christmas",
+        "q": "Why do you think people decide to shop in these ways?",
+        "follow": "Which is more fun?"
+      },
+      {
+        "a": "A big decorated house",
+        "b": "A simple Christmas wreath",
+        "q": "Why do you think these people decorated their homes like this?",
+        "follow": "Do you like lots of decorations or just a few?"
+      },
+      {
+        "a": "Travelling home for Christmas",
+        "b": "Staying at home at Christmas",
+        "q": "Why do you think people choose to spend Christmas like this?",
+        "follow": "What do you usually do?"
+      }
+    ],
+    "guide": {
+      "ind": [
+        "Read the question aloud. The student compares and gives at least two reasons for each photo.",
+        "If they only describe, stop them: 'Yes, but WHY did they choose it?'",
+        "Then you answer the follow-up question and they react."
+      ],
+      "pair": [
+        "A has 1 minute; B checks that A answered the question, not just compared.",
+        "B answers the short question (30 seconds). Swap."
+      ],
+      "grp": [
+        "Teams brainstorm reasons for each photo in 1 minute (the more creative the better).",
+        "A volunteer speaks for 1 minute with the team's reasons. Vote for the most convincing answer."
+      ]
+    },
+    "end": "Real or artificial tree: what's your choice?",
+    "coverQ": "real christmas tree farm",
+    "coverP": "Realistic photo of real christmas tree farm."
+  },
+  {
+    "id": "xmas-b2-discuss",
+    "name": "Christmas Decide Together",
+    "cat": "xmas",
+    "lv": [
+      "B1",
+      "B2"
+    ],
+    "fmts": [
+      "ind",
+      "pair",
+      "grp"
+    ],
+    "ages": [
+      "14-16",
+      "16-18",
+      "19-25",
+      "adults"
+    ],
+    "kind": "single",
+    "examPart": "B2 First Speaking Part 3 · two minutes discussing five options",
+    "gram": [],
+    "focus": "Discussing options: What do you think about…? · That's a good point, but… · Shall we move on to…?",
+    "desc": "A Christmas question and five options. Talk about all of them together for two minutes, like Part 3.",
+    "instr": "Talk to your partner for 2 minutes about all five options. Give reasons, ask your partner's opinion and react to what they say. You don't need to decide yet!",
+    "ph": [
+      "Shall we start with…?",
+      "What do you think about…?",
+      "That's a good point, but…",
+      "I hadn't thought of that.",
+      "Shall we move on to…?"
+    ],
+    "timer": 120,
+    "cards": [
+      {
+        "t": "Your class is organising a Christmas party. How could these things make it a success?",
+        "sub": [
+          "Music",
+          "Food",
+          "Games",
+          "Decorations",
+          "Secret Santa"
+        ]
+      },
+      {
+        "t": "Why might these things make people stressed at Christmas?",
+        "sub": [
+          "Buying presents",
+          "Cooking for the family",
+          "Spending too much money",
+          "Family arguments",
+          "Travelling"
+        ]
+      },
+      {
+        "t": "How could these presents make a teenager happy?",
+        "sub": [
+          "Concert tickets",
+          "Clothes",
+          "A video game",
+          "Money",
+          "A trip"
+        ]
+      },
+      {
+        "t": "How could these ideas make Christmas more eco-friendly?",
+        "sub": [
+          "Second-hand presents",
+          "Recycled wrapping paper",
+          "A tree in a pot",
+          "Less food waste",
+          "LED lights"
+        ]
+      },
+      {
+        "t": "What are the good things about these ways of spending the Christmas holidays?",
+        "sub": [
+          "Skiing",
+          "Staying at home",
+          "Visiting relatives",
+          "Travelling abroad",
+          "Doing a part-time job"
+        ]
+      },
+      {
+        "t": "How could these things help someone who is alone at Christmas?",
+        "sub": [
+          "A phone call",
+          "An invitation to dinner",
+          "A home-made present",
+          "Volunteering together",
+          "A Christmas card"
+        ]
+      },
+      {
+        "t": "How important are these Christmas traditions for families?",
+        "sub": [
+          "Decorating the tree",
+          "Eating together",
+          "Watching a Christmas film",
+          "Giving presents",
+          "Going to a Christmas market"
+        ]
+      },
+      {
+        "t": "Your town wants more people to visit at Christmas. How could these ideas help?",
+        "sub": [
+          "An ice rink",
+          "A Christmas market",
+          "A light show",
+          "A concert",
+          "A Santa run"
+        ]
+      }
+    ],
+    "guide": {
+      "ind": [
+        "Be the partner: give your opinion on two options and keep asking theirs.",
+        "Practise turn-taking: they must ask you at least three questions."
+      ],
+      "pair": [
+        "Set the timer to 2 minutes. Talk about ALL five options.",
+        "Rule: nobody talks for more than 20 seconds without asking the partner something."
+      ],
+      "grp": [
+        "Groups of 3 (exam format). One extra student is the examiner and ticks every option they mention.",
+        "Feedback: which option did they talk about most, and which did they forget?"
+      ]
+    },
+    "end": "Which Christmas tradition would you never give up?",
+    "coverQ": "christmas party decorations",
+    "coverP": "Realistic photo of christmas party decorations."
+  },
+  {
+    "id": "xmas-b2-decision",
+    "name": "Christmas Decision Time",
+    "cat": "xmas",
+    "lv": [
+      "B1",
+      "B2"
+    ],
+    "fmts": [
+      "ind",
+      "pair",
+      "grp"
+    ],
+    "ages": [
+      "14-16",
+      "16-18",
+      "19-25",
+      "adults"
+    ],
+    "kind": "single",
+    "examPart": "B2 First Speaking Part 3 · one minute to reach a decision",
+    "gram": [],
+    "focus": "Reaching a decision: So, which one shall we choose? · I think … would be the best because… · Let's agree to disagree · We've decided on…",
+    "desc": "The decision stage of Part 3. Five options, one minute, and you have to choose together.",
+    "instr": "You have 1 minute to decide together. Give reasons, try to agree, and at the end say clearly what you've chosen. It's OK if you don't agree, but you must try!",
+    "ph": [
+      "So, which one shall we go for?",
+      "I think… would be the best because…",
+      "I'm not sure about that. What about…?",
+      "OK, I can live with that.",
+      "Let's agree to disagree.",
+      "So we've decided on…"
+    ],
+    "timer": 60,
+    "cards": [
+      {
+        "t": "Which present would be the best for a grandparent?",
+        "sub": [
+          "A photo album",
+          "A cooking class",
+          "A smart speaker",
+          "A warm scarf",
+          "A day out with the family"
+        ]
+      },
+      {
+        "t": "Which is the most important thing for a good Christmas party?",
+        "sub": [
+          "Music",
+          "Food",
+          "Games",
+          "Decorations",
+          "The people"
+        ]
+      },
+      {
+        "t": "Which Christmas tradition should every family keep?",
+        "sub": [
+          "Eating together",
+          "Decorating the tree",
+          "Watching a Christmas film",
+          "Giving presents",
+          "Going for a winter walk"
+        ]
+      },
+      {
+        "t": "Which TWO ideas would make Christmas more eco-friendly?",
+        "sub": [
+          "Second-hand presents",
+          "Recycled wrapping paper",
+          "A tree in a pot",
+          "Less food waste",
+          "LED lights"
+        ]
+      },
+      {
+        "t": "Which activity would be the best for a class Christmas trip?",
+        "sub": [
+          "Ice skating",
+          "A Christmas market",
+          "A cinema trip",
+          "A baking workshop",
+          "A light show"
+        ]
+      },
+      {
+        "t": "Which job would be the most fun to do at Christmas?",
+        "sub": [
+          "Santa in a shopping centre",
+          "Christmas market seller",
+          "Present wrapper",
+          "Ski instructor",
+          "Chef in a restaurant"
+        ]
+      },
+      {
+        "t": "Which would be the hardest to give up for one Christmas?",
+        "sub": [
+          "Presents",
+          "Christmas food",
+          "Decorations",
+          "Christmas music",
+          "Holidays from school or work"
+        ]
+      },
+      {
+        "t": "Which TWO things cause the most stress at Christmas?",
+        "sub": [
+          "Buying presents",
+          "Cooking",
+          "Spending money",
+          "Family arguments",
+          "Travelling"
+        ]
+      }
+    ],
+    "guide": {
+      "ind": [
+        "Set the timer to 1 minute. Disagree with the student's first choice so they have to negotiate.",
+        "At the end they must say: 'So we've decided on…'."
+      ],
+      "pair": [
+        "1 minute to agree. The last sentence must be the final decision.",
+        "If you can't agree, say so politely: 'Let's agree to disagree.'"
+      ],
+      "grp": [
+        "Pairs decide, then each pair announces its choice in one sentence with the main reason.",
+        "Write the results on the board: did the class agree?"
+      ]
+    },
+    "end": "Was it easy to agree with your partner?",
+    "coverQ": "christmas presents choosing",
+    "coverP": "Realistic photo of christmas presents choosing."
   }
 ]
